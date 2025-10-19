@@ -1,0 +1,7 @@
+region            = "eu-west-1"
+env               = "staging"
+db_name           = "stagingdb"
+db_user           = "staginguser"
+db_password       = "stagingpass456"
+db_subnet_group   = "staging-subnet-group"
+db_security_group = "sg-0abcdef1234567890"

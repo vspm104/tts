@@ -1,0 +1,7 @@
+region            = "eu-west-1"
+env               = "dev"
+db_name           = "devdb"
+db_user           = "devuser"
+db_password       = "devpass123"
+db_subnet_group   = "dev-subnet-group"
+db_security_group = "sg-0123456789abcdef0"

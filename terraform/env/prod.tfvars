@@ -1,0 +1,7 @@
+region            = "eu-west-1"
+env               = "prod"
+db_name           = "proddb"
+db_user           = "produser"
+db_password       = "prodpass789"
+db_subnet_group   = "prod-subnet-group"
+db_security_group = "sg-0fedcba9876543210"

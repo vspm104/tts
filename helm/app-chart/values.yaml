@@ -1,0 +1,12 @@
+replicaCount: 2
+image:
+  repository: myregistry/app
+  tag: latest
+service:
+  port: 8080
+db:
+  host: ""
+  user: ""
+  password: ""
+istio:
+  enabled: true
